@@ -33,3 +33,10 @@ syntect = { version = "5.2", default-features = false, features = [
 
 # System font database
 fontdb = "0.23"
+
+[profile.release]
+opt-level = "z"      # optimasi untuk ukuran
+lto = "fat"          # Link Time Optimization
+codegen-units = 1
+panic = "abort"
+strip = true
